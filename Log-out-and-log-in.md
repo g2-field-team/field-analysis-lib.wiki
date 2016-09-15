@@ -2,11 +2,10 @@
 
 2: Source script everytime you open a new terminal window
 
-```. /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup```
+     . /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
 
 3: Use ```ups``` to setup the right environment for gm2 (setup is a UPS command)
-
-```setup gm2 v6_04_00 -q prof```
+     setup gm2 v6_04_00 -q prof
 
 4: Make your development director, for example
 
@@ -15,20 +14,20 @@
 
 5: Use mrb to initialize your development environment
 
-```mrb newDev
-.  localProducts_gm2_v06_04_00_prof/setup```
+     mrb newDev
+     .  localProducts_gm2_v06_04_00_prof/setup
 
 6: Check out code (our github repository)
 
-```cd Some_Directory_You_Made
-git clone git@github.com:g2-field-team/field-analysis-lib.git
-cd field-analysi-lib/examples
-git checkout develop```
+     cd Some_Directory_You_Made
+     git clone git@github.com:g2-field-team/field-analysis-lib.git
+     cd field-analysi-lib/examples
+     git checkout develop
 
 Move the files to your development director
 
-```cp –r * $MRB_SOURCE
-cd $MRB_SOURCE```
+     cp –r * $MRB_SOURCE
+     cd $MRB_SOURCE
 
 7: Build the example
 
