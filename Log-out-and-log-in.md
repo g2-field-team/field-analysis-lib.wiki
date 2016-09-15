@@ -10,8 +10,8 @@
 
 4: Make your development director, for example
 
-```mkdir ~/myDev
-cd ~/myDev```
+    mkdir ~/myDev
+    cd ~/myDev
 
 5: Use mrb to initialize your development environment
 
@@ -37,16 +37,15 @@ cd $MRB_SOURCE```
      mrb b --generator ninja
 
 8: Run the example
-
-```cd myTestModules/myExampleFcl
-gm2 –c myExampleFcl.fcl```
+     cd myTestModules/myExampleFcl
+     gm2 –c myExampleFcl.fcl
 
 9: If you open a new terminal and plan to run the code again
 
-```. /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
-cd ~/myDev
-.  localProducts_gm2_v06_04_00_prof/setup
-. mrb s
-cd myTestModules/myExampleFcl
-gm2 –c myExampleFcl.fcl```
+     . /cvmfs/gm2.opensciencegrid.org/prod/g-2/setup
+     cd ~/myDev
+     .  localProducts_gm2_v06_04_00_prof/setup
+     . mrb s
+     cd myTestModules/myExampleFcl
+     gm2 –c myExampleFcl.fcl
 
