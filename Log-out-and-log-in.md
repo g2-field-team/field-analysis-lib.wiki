@@ -32,9 +32,9 @@ cd $MRB_SOURCE```
 
 7: Build the example
 
-```mrb uc
-. mrb s
-mrb b --generator ninja```
+     mrb uc
+     . mrb s
+     mrb b --generator ninja
 
 8: Run the example
 
