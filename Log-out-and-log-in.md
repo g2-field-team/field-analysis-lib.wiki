@@ -48,4 +48,6 @@ Move the files to your development director
      cd myTestModules/myExampleFcl
      gm2 –c myExampleFcl.fcl
 
-10: If you edit your code and want to recompile the code, run ```mrb b --generator ninja``` before you execute gm2
+10: If you edit your code and want to recompile the code, run ```mrb b --generator ninja``` before you execute gm2.
+
+11: If you added another file or subdirectory, you need to run ```mrb uc``` before ```. mrb s`` and compiling the code.
